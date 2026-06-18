@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CC ",
+    "CB ",
+    " B "
+  ],
+  "key": {
+    "C": { "item": "minecraft:cooked_beef" },
+    "B": { "item": "minecraft:bone" }
+  },
+  "result": {
+    "id": "cooked_beef_axe:cooked_beef_axe",
+    "count": 1
+  }
+}
